@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+        min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.login_container {
+    /* text-align: center; */
+}
+
+#login_form>div{
+    margin: 20px 0px;
+}
+
+#login_form>div>input{
+    display: block;
+    outline: none;
+    border: none;
+    padding: 8px 0px;
+    border-bottom: 1px solid #ccc;
+}
+
+#login_form>div>input:focus {
+    border-bottom-color: dodgerblue;
+}
+
+button {
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    width: 100%;
+    background-color: dodgerblue;
+    color: white;
+}
